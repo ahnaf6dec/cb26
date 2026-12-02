@@ -28,7 +28,7 @@ ll rangeSum(const vector<ll>& pref, int l, int r) {
 int main() {
   cin.tie(0)->sync_with_stdio(0);
   int N, Q;
-  if (!(cin >> N >> Q)) return 0;
+  cin >> N >> Q;
 
   vector<int> A(N);
   for (int i = 0; i < N; ++i) {
